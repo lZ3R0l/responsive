@@ -1,0 +1,159 @@
+body {
+  margin: 0;
+  font-family: 'Inter', Arial, sans-serif;
+  background: #fff;
+  min-height: 100vh;
+  position: relative;
+  color: #292933;
+}
+
+header {
+  position: relative;
+  z-index: 2;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 48px 0 0 8vw;
+  font-size: 16px;
+  background: transparent;
+}
+
+.logo {
+  font-family: 'Montserrat', Arial, sans-serif;
+  font-weight: 700;
+  font-size: 24px;
+  margin-right: 60px;
+  letter-spacing: -1px;
+}
+
+.navbar ul {
+  display: flex;
+  gap: 36px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #292933;
+  font-weight: 400;
+  transition: color 0.2s;
+}
+
+.navbar a:hover {
+  color: #ffb300;
+}
+
+.main-content {
+  display: flex;
+  min-height: 80vh;
+  z-index: 1;
+  position: relative;
+}
+
+.left, .right {
+  flex: 1 1 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 0 8vw;
+}
+
+.left {
+  min-width: 0;
+  z-index: 2;
+}
+
+.left h1 {
+  font-size: 90px;
+  font-family: 'Montserrat', Arial, sans-serif;
+  font-weight: 700;
+  margin: 0 0 32px 0;
+  letter-spacing: -2px;
+}
+
+.left p {
+  font-size: 22px;
+  color: #444657;
+  max-width: 420px;
+  margin-bottom: 80px;
+}
+
+.arrow {
+  font-size: 22px;
+  margin-top: 60px;
+  color: #292933;
+}
+
+.right {
+  align-items: flex-end;
+  justify-content: flex-start;
+  padding-top: 48px;
+  z-index: 2;
+}
+
+.right img {
+  width: 100%;
+  max-width: 600px;
+  border-radius: 0;
+  object-fit: cover;
+  aspect-ratio: 1/1;
+  box-shadow: none;
+}
+
+@media (max-width: 900px) {
+  .main-content {
+    flex-direction: column;
+    min-height: unset;
+  }
+  .left, .right {
+    padding: 32px 5vw;
+    align-items: flex-start;
+  }
+  .left h1 {
+    font-size: 48px;
+  }
+  .right img {
+    max-width: 100%;
+    margin-top: 32px;
+  }
+  .arrow {
+    margin-bottom: 32px;
+  }
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 32px 5vw 0 5vw;
+    font-size: 15px;
+  }
+  .logo {
+    margin-right: 0;
+    margin-bottom: 16px;
+    font-size: 20px;
+  }
+  .navbar ul {
+    gap: 18px;
+  }
+  .left h1 {
+    font-size: 32px;
+  }
+  .left p {
+    font-size: 16px;
+    margin-bottom: 40px;
+  }
+  .arrow {
+    font-size: 18px;
+    margin-top: 32px;
+  }
+  .right img {
+    aspect-ratio: unset;
+    height: auto;
+  }
+}
